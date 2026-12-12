@@ -3035,3 +3035,54 @@ h2 {
     display: block;
   }
 }
+
+/* ---------- 班表助理小程序码（首页免费区、排班服务页） ---------- */
+
+.mp-code {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: 0;
+  padding: 12px 18px 12px 12px;
+  border-radius: var(--r-md);
+  background: var(--primary-soft);
+}
+
+/* 码本身始终垫白底，深色主题下也保证识别 */
+.mp-code img {
+  flex: none;
+  width: 88px;
+  height: 88px;
+  padding: 4px;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.mp-code figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.mp-code strong {
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.mp-code-lg {
+  max-width: 520px;
+  margin-top: var(--s4);
+  padding: 16px 24px 16px 16px;
+}
+
+.mp-code-lg img {
+  width: 120px;
+  height: 120px;
+}
+
+.mp-code-lg strong {
+  font-size: 17px;
+}
