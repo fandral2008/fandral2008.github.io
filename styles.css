@@ -3086,3 +3086,15 @@ h2 {
 .mp-code-lg strong {
   font-size: 17px;
 }
+
+@media (min-width: 761px) {
+  .open-grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1080px) {
+  .tile-tablet-wide {
+    grid-column: span 2;
+  }
+}
